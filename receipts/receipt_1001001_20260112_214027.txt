@@ -1,0 +1,10 @@
+STATE BANK OF INDIA
+ATM TRANSACTION RECEIPT
+------------------------------
+Account No : XXXX1001
+Transaction: Withdraw
+Amount     : ₹500
+Balance    : ₹11500
+Date & Time: 12-01-2026 21:40:27
+------------------------------
+Thank you for banking with SSI

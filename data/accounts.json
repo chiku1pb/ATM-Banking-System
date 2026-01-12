@@ -1,0 +1,50 @@
+{
+    "1001001": {
+        "name": "malav sinchaniya",
+        "pin": "1234",
+        "balance": 11500,
+        "transactions": [
+            {
+                "type": "deposit",
+                "amount": 2000,
+                "date": "12-01-26 21:05:02"
+            },
+            {
+                "type": "Withdraw",
+                "amount": 1500,
+                "date": "12-01-2026 21:05:02"
+            },
+            {
+                "type": "deposit",
+                "amount": 1500,
+                "date": "12-01-26 21:28:18"
+            },
+            {
+                "type": "Withdraw",
+                "amount": 500,
+                "date": "12-01-2026 21:40:27"
+            }
+        ],
+        "attempts": 0,
+        "locked": false
+    },
+    "1001002": {
+        "name": "prince vaghela",
+        "pin": "4321",
+        "balance": 20000,
+        "transactions": [
+            {
+                "type": "deposit",
+                "amount": 1000,
+                "date": "12-01-26 21:46:09"
+            },
+            {
+                "type": "Withdraw",
+                "amount": 6000,
+                "date": "12-01-2026 21:46:30"
+            }
+        ],
+        "attempts": 0,
+        "locked": false
+    }
+}

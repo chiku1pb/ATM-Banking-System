@@ -1,0 +1,10 @@
+SAHI SALAMAT BANK
+ATM TRANSACTION RECEIPT
+------------------------------
+Account No : XXXX1002
+Transaction: Deposit
+Amount     : ₹1000
+Balance    : ₹26000
+Date & Time: 12-01-2026 21:46:09
+------------------------------
+Thank you for banking with SSI

@@ -1,0 +1,10 @@
+SAHI SALAMAT BANK
+ATM TRANSACTION RECEIPT
+------------------------------
+Account No : XXXX1002
+Transaction: Withdraw
+Amount     : ₹6000
+Balance    : ₹20000
+Date & Time: 12-01-2026 21:46:30
+------------------------------
+Thank you for banking with SSB
